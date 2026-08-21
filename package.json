@@ -10,7 +10,6 @@
     "hono": "^4.13.3"
   },
   "devDependencies": {
-    "@types/node": "^26.2.0",
-    "wrangler": "^4.125.0"
+    "wrangler": "^4.110.0"
   }
 }

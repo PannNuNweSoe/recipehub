@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #1B4B43;
+  font-family: 'Inter', sans-serif;
+  color: #23201B;
+}
+
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+  color: #FBF7EF;
+}
+
+.eyebrow {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #E8A33D;
+  margin: 0 0 4px;
+}
+
+.topbar h1 {
+  font-family: 'Fraunces', serif;
+  font-size: 40px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.btn-accent {
+  background: #E8A33D;
+  color: #23201B;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-accent:hover { filter: brightness(1.08); }
+
+.btn-ghost {
+  background: transparent;
+  border: 1px solid #D8CBAF;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #23201B;
+}
+
+.btn-danger {
+  background: transparent;
+  border: 1px solid #B5462F;
+  color: #B5462F;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn-danger:hover { background: #B5462F; color: #fff; }
+
+.card {
+  background: #FBF7EF;
+  border-radius: 4px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+}
+
+.form-card { margin-bottom: 32px; max-width: 560px; }
+.form-card h2 { font-family: 'Fraunces', serif; margin-top: 0; }
+.form-card label { display: block; font-size: 13px; font-weight: 500; margin-bottom: 14px; }
+.form-card input, .form-card textarea {
+  width: 100%; margin-top: 6px; padding: 10px; border: 1px solid #D8CBAF;
+  border-radius: 4px; font-family: inherit; font-size: 14px;
+}
+.row { display: flex; gap: 16px; }
+.row label { flex: 1; }
+.hint { color: #8A7F68; font-weight: 400; }
+.form-actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 8px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 28px;
+}
+
+.recipe-card {
+  position: relative;
+  border-top: 3px dashed #D8CBAF;
+  transition: transform 0.15s ease;
+}
+.tilt-left { transform: rotate(-1deg); }
+.tilt-right { transform: rotate(1deg); }
+.recipe-card:hover { transform: rotate(0deg); }
+
+.stamp {
+  position: absolute;
+  top: -14px;
+  right: 20px;
+  background: #1B4B43;
+  color: #FBF7EF;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  letter-spacing: 0.04em;
+}
+
+.recipe-card h3 {
+  font-family: 'Fraunces', serif;
+  font-size: 22px;
+  margin: 8px 0 4px;
+}
+.desc { color: #5B5344; font-size: 14px; margin: 0 0 10px; }
+.meta {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  color: #8A7F68;
+  display: flex;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.section { margin-top: 14px; }
+.label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #8A7F68;
+  margin: 0 0 6px;
+}
+.section ul, .section ol { margin: 0; padding-left: 18px; font-size: 14px; }
+.section li { margin-bottom: 4px; }
+
+.card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #EAE2CF;
+}
+
+.empty, .empty-state {
+  color: #FBF7EF;
+  text-align: center;
+  padding: 60px 0;
+}
+.empty-state .hint { color: #B7CFC7; }
